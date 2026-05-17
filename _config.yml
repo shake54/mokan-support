@@ -1,0 +1,10 @@
+title: mokan Support
+description: mokan のサポート、プライバシーポリシー、利用規約
+lang: ja
+url: "https://shake54.github.io"
+baseurl: "/mokan-support"
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - README.md
