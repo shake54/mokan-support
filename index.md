@@ -6,13 +6,12 @@ description: mokan のサポート、FAQ、利用規約、プライバシーポ�
 
 # mokan サポート
 
-<p class="lead">mokan は、人物・グループ・プロフィール・メモをやさしく記録するためのアプリです。このページでは、サポート情報、プライバシーポリシー、利用規約などを掲載しています。</p>
+<p class="lead">mokan は、人物・グループ・プロフィール・メモをやさしく記録し、必要に応じてモカンチャットで会話やメッセージ作りを補助するアプリです。このページでは、サポート情報、プライバシーポリシー、利用規約などを掲載しています。</p>
 
 <div class="page-links">
   <a class="page-link" href="{{ '/support/' | relative_url }}"><strong>サポート・FAQ</strong><span>よくある質問とお問い合わせ先</span></a>
   <a class="page-link" href="{{ '/privacy/' | relative_url }}"><strong>プライバシーポリシー</strong><span>データの保存・利用について</span></a>
   <a class="page-link" href="{{ '/terms/' | relative_url }}"><strong>利用規約</strong><span>mokan のご利用条件</span></a>
-  <a class="page-link" href="{{ '/licenses/' | relative_url }}"><strong>オープンソースライセンス</strong><span>利用ライブラリとライセンス表記</span></a>
 </div>
 
 ## お問い合わせ
@@ -31,4 +30,4 @@ description: mokan のサポート、FAQ、利用規約、プライバシーポ�
 
 ---
 
-最終更新日: 2026年5月17日
+最終更新日: 2026年6月14日
