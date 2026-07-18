@@ -205,3 +205,31 @@ th { color: var(--muted); font-weight: 700; }
   .site-nav { justify-content: flex-start; }
   .content-card { border-radius: 24px; }
 }
+
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  transform: translateY(-160%);
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 700;
+}
+
+.content-card:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
